@@ -15,7 +15,7 @@ void DisplayMenu(int selected) {
 
     system("cls");
 
-    printf("===== APLIKASI INVENTARIS TOKO SIX SEVEN =====\n\n");
+    printf("[===== APLIKASI INVENTARIS TOKO SIX SEVEN =====]\n\n");
 
     for (int i = 0; i < 5; i++) {
         if (i == selected) printf(" > %s\n", Menu[i]);
